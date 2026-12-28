@@ -203,7 +203,7 @@ If you're in one of my classes — Network Architectures, Cryptography, Blockcha
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=rodgersprofessor&show_icons=true&hide_border=true&theme=github_dark" height="150" />
+<img src="https://github-readme-stats.vercel.app/api?username=rodgersprofessor&show_icons=true&hide_border=true&theme=transparent" height="150" />
 
 <sub>🇰🇪 Nairobi → 🇰🇷 Busan · Speaks English, Kiswahili, Dholuo</sub>
 
