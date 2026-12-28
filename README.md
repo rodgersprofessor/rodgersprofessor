@@ -86,35 +86,84 @@ for idx, period, data in blocks:
 
 | Area | Focus |
 |---|---|
-| 🌐 **Networks** | Routing & switching, network architectures, troubleshooting, network automation with Python |
-| 🔐 **Cryptography** | Foundational algorithms, data integrity, enterprise encryption, post-quantum signatures |
-| ⛓️ **Blockchain** | Decentralised systems, smart contracts, blockchain in AI-driven environments |
-| 🤖 **AI** | AI agents, AI workflow, agent security, AI applications — and everything else AI |
-| 🛡️ **Security** | Network security infrastructure, IT governance, compliance (ISO, ODPC) |
-| 💻 **Development** | Software engineering, Python & TypeScript applications, APIs, workflow automation |
-| 🌱 **Open-Source Development** | Community contributions, open tooling, public teaching & research repositories |
-| 🐧 **Linux** | System administration, shell scripting, server hardening, networking & security tooling |
+| 🌐 **Networks & Infrastructure** | Routing & switching, Python network automation, Linux hardening, virtualization & homelab security testbeds |
+| 🔐 **Cryptography & Security** | Foundational & post-quantum signatures, enterprise encryption, network security, IT governance & compliance (ISO, ODPC)|
+| ⛓️ **Blockchain & Web3** | Decentralised systems, smart contracts, content provenance, blockchain in AI-driven environments |
+| 🤖 **Artificial Intelligence** | AI agents, agent security, workflow automation, computer vision & applied AI |
+| 💻 **Software & Open Source** |Python & TypeScript applications, APIs, open tooling, public teaching & research repositories |
 | 🖥️ **Infrastructure & Homelab** | Virtualization, self-hosted services, containerization, isolated network & security testbeds |
-| 🎓 **Education** | Curriculum design, mentorship systems, SDG 4 |
+| 🎓 **Education & Mentorship** | Curriculum design, mentorship systems, SDG 4 |
 
 ---
 
-### 🧪 Labs & projects
+### 🧪 Research & projects
 
 | Project | Stack | Role |
 |---|---|---|
 | [Blockchain & ML Framework for Detecting Cloned and Refilled Alcohol](https://github.com/rodgersprofessor/Blockchain-and-ML-Framework-for-Detecting-Cloned-and-Refilled-Alcohol) | HTML · MIT | Main |
-| [Beyond Efficiency: A Socio-Technical Framework and Exploratory Evidence for Community-Aware AI Data Center Siting in South Korea](https://github.com/torjoymorshad/beyond-efficiency-siting) | Python | Contributor |
-| [Portable AI-Based Driver Drowsiness and Distraction Detection System](https://github.com/karkidipak/Portable-AI-Based-Driver-Drowsiness-and-Distraction-Detection-System) | Python · OpenCV | Supervisor |
-| [AI-Based Mouse and Keyboard](https://github.com/alal23120126-cell/Twenty3) | Python · OpenCV | Supervisor |
-| [Real-Time Weapon Detection System (YOLO)](https://github.com/torjoymorshad/weapon-detection-yolo) | Python · YOLO | Supervisor |
-| [Speed Camera Detection System](https://github.com/visionX77/Speed-Camera-detection) | Python · OpenCV | Supervisor |
-| [AI/ML campus maintenance system for reporting, classifying, prioritizing, and managing university facility](https://github.com/taimurahman740-art/Team-INNOVEXA) | *Stack* | Supervisor |
+| [Beyond Efficiency: Community-Aware AI Data Center Siting](https://github.com/torjoymorshad/beyond-efficiency-siting) | Python | Contributor |
 | [Your Erasmus Guide](https://github.com/rodgersprofessor/your-erasmus-guide) | TypeScript | Main |
-| 🔒 `blockchainlive` | Python | Main |
-| 🔒 `blockdemo` | Python | Main |
-<sub>🔒 = private for now · teaching repos are opened up as courses go public</sub>
+| 🔒 `blockchainlive` / `blockdemo` | Python | Main |
 
+<sub>🔒 = private for now · teaching repos open up as courses go public</sub>
+
+---
+
+### 👨‍🏫 Supervised Student Projects
+
+<details>
+<summary><strong>⛓️ Blockchain (6 projects)</strong></summary>
+
+| Project | Repository |
+|---|---|
+| Internship Certificate Blockchain | [tenzin-blip-ai/internship-certificate-blockchain](https://github.com/tenzin-blip-ai/internship-certificate-blockchain) |
+| VeriCert (MKR) | [mynameismkr/VeriCert](https://github.com/mynameismkr/VeriCert) |
+| VeriCert (Rajiv) | [rajivtmg-source/vericert](https://github.com/rajivtmg-source/vericert) |
+| CertiChain DApp | [Suraj-1010/certichain-dapp](https://github.com/Suraj-1010/certichain-dapp) |
+| Arbin Blockchain Project | [chaudharyarbin17-creator/arbin-](https://github.com/chaudharyarbin17-creator/arbin-) |
+| Margad2002 *(link to specific repo)* | [margad2002](https://github.com/margad2002) |
+
+</details>
+
+<details>
+<summary><strong>🎓 Capstone Projects (5 projects)</strong></summary>
+
+| Team / Project | Description | Repository |
+|---|---|---|
+| **Team INNOVEXA** | AI/ML campus facility maintenance system | [taimurahman740-art/Team-INNOVEXA](https://github.com/taimurahman740-art/Team-INNOVEXA) |
+| **Team Phuyol** | Smart Recycle Bin | [sujan-cpu/Smart-Recycle-Binp](https://github.com/sujan-cpu/Smart-Recycle-Binp) |
+| **Korea Unlocked** | Capstone group project | [koreaunlocked282-blip/Group-Work](https://github.com/koreaunlocked282-blip/Group-Work) |
+| **Project Navigation** | Navigation system | [7oveisu123-rgb/project-navigation](https://github.com/7oveisu123-rgb/project-navigation) |
+| **Smart Attendance** | Automated attendance system | [lamahoney/Smart-Attendance](https://github.com/lamahoney/Smart-Attendance) |
+
+</details>
+
+<details>
+<summary><strong>📱 Mobile Programming (7 projects)</strong></summary>
+
+| Project | Repository |
+|---|---|
+| ShelfLife | [shakil261109/Shelflife](https://github.com/shakil261109/Shelflife) |
+| MindMesh | [jitendrahamal58-create/MindMesh](https://github.com/jitendrahamal58-create/MindMesh) |
+| Fresh Farm | [karkidipak/Fresh-Farm](https://github.com/karkidipak/Fresh-Farm) |
+| UniSphere | [Suraj-1010/UniSphere](https://github.com/Suraj-1010/UniSphere) |
+| Xray Client | [xannaxks/xray-client-course-work](https://github.com/xannaxks/xray-client-course-work) |
+| Mobile Programming App | [alal23120126-cell/Mobile-programming-Application](https://github.com/alal23120126-cell/Mobile-programming-Application) |
+| StudentHub | [ausru035/StudentHub](https://github.com/ausru035/StudentHub) |
+
+</details>
+
+<details>
+<summary><strong>🤖 AI & Computer Vision (4 projects)</strong></summary>
+
+| Project | Stack | Repository |
+|---|---|---|
+| Portable AI Driver Drowsiness & Distraction Detection | Python · OpenCV | [karkidipak/...](https://github.com/karkidipak/Portable-AI-Based-Driver-Drowsiness-and-Distraction-Detection-System) |
+| AI-Based Mouse and Keyboard | Python · OpenCV | [alal23120126-cell/Twenty3](https://github.com/alal23120126-cell/Twenty3) |
+| Real-Time Weapon Detection System | Python · YOLO | [torjoymorshad/weapon-detection-yolo](https://github.com/torjoymorshad/weapon-detection-yolo) |
+| Speed Camera Detection System | Python · OpenCV | [visionX77/Speed-Camera-detection](https://github.com/visionX77/Speed-Camera-detection) |
+
+</details>
 ---
 
 ### 🧭 Currently exploring
@@ -149,7 +198,7 @@ Repos I've forked to study and experiment with:
 
 ### 🎓 For my students
 
-If you're in one of my classes — **Network Architectures, Cryptography, or Blockchain** — lab materials will live in the repos above. Open an issue if something breaks; that counts as participation. 😉
+If you're in one of my classes — Network Architectures, Cryptography, Blockchain, Mobile Programming, or Capstone — lab materials and featured student builds live above. Open an issue if something breaks; that counts as participation. 😉
 
 ---
 
