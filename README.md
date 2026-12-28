@@ -102,7 +102,6 @@ for idx, period, data in blocks:
 |---|---|---|
 | [Blockchain & ML Framework for Detecting Cloned and Refilled Alcohol](https://github.com/rodgersprofessor/Blockchain-and-ML-Framework-for-Detecting-Cloned-and-Refilled-Alcohol) | HTML · MIT | Main |
 | [Beyond Efficiency: Community-Aware AI Data Center Siting](https://github.com/torjoymorshad/beyond-efficiency-siting) | Python | Contributor |
-| [Your Erasmus Guide](https://github.com/rodgersprofessor/your-erasmus-guide) | TypeScript | Main |
 | 🔒 `blockchainlive` / `blockdemo` | Python | Main |
 
 <sub>🔒 = private for now · teaching repos open up as courses go public</sub>
